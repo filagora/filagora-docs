@@ -29,6 +29,16 @@ jobs:
         with:
           hugo-version: '0.169.0'
           extended: true
+      - name: Download the Hugo modules (with retries)
+        # The Go module proxy answers "not found" the first time it sees a new
+        # commit and Go then falls back to git, where parallel downloads can
+        # race. Each attempt warms the proxy and keeps what it fetched.
+        run: |
+          for attempt in 1 2 3 4 5; do
+            bash scripts/hugo.sh mod graph >/dev/null && exit 0
+            echo "attempt $attempt failed; retrying"; sleep 20
+          done
+          exit 1
       - name: Generate the package pages from the packages' READMEs
         run: SYNC_SOURCE=github bash scripts/sync-packages.sh
       - name: Build this ref
