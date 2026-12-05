@@ -7,7 +7,7 @@ require (
 	github.com/filagora/filagora-ai-forums v0.1.4-0.20261203030538-996ba05c31a3 // indirect
 	github.com/filagora/filagora-cms v0.4.11 // indirect
 	github.com/filagora/filagora-compliance v0.1.4-0.20261203030551-28c24e2aea5a // indirect
-	github.com/filagora/filagora-core v0.2.9-0.20261203030557-b65bd504bf6e // indirect
+	github.com/filagora/filagora-core v0.2.9-0.20261205142340-66c4ce0fe70c // indirect
 	github.com/filagora/filagora-demo v0.0.0-20261203030604-c93e85eb3be2 // indirect
 	github.com/filagora/filagora-entitlements v0.2.7-0.20261203030618-cb3f6eb20cb4 // indirect
 	github.com/filagora/filagora-forum-bugreports v0.1.5-0.20261203030625-bd98585bb5ed // indirect
