@@ -1,5 +1,6 @@
 ---
 title: Architecture
+doc_type: concept
 weight: 10
 description: The package family and how the packages depend on each other.
 ---

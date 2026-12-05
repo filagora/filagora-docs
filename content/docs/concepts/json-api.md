@@ -1,5 +1,6 @@
 ---
 title: JSON API
+doc_type: concept
 weight: 50
 description: How the plugins package's JSON API is called, who may call it, how it is limited and cached, and how stable it is.
 ---

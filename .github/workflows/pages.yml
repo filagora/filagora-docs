@@ -41,6 +41,11 @@ jobs:
           exit 1
       - name: Generate the package pages from the packages' READMEs
         run: SYNC_SOURCE=github bash scripts/sync-packages.sh
+      - name: Check the pages against the writing standard
+        # Advisory until the three repositories that already have a docs/ folder
+        # (shared, zencart, the site) carry the front matter; then remove the next line.
+        continue-on-error: true
+        run: python3 scripts/lint-docs.py
       - name: Build this ref
         run: bash scripts/hugo.sh --gc --minify --environment production
         env:

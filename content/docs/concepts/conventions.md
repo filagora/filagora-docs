@@ -1,5 +1,6 @@
 ---
 title: Conventions
+doc_type: concept
 weight: 20
 description: Namespaces, config, tables, user model, models and versioning rules every package follows.
 ---
