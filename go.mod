@@ -22,7 +22,7 @@ require (
 	github.com/filagora/filagora-push v0.1.4-0.20261205152440-e15d280cce5f // indirect
 	github.com/filagora/filagora-search v0.2.8-0.20261205151320-1e0276bdcd95 // indirect
 	github.com/filagora/filagora-shared v0.0.0-20261205130144-77f64ecef541 // indirect
-	github.com/filagora/filagora-zencart v0.14.12-0.20261205133855-5c3c0e358258 // indirect
+	github.com/filagora/filagora-zencart v0.14.12-0.20261205161003-b34f6b62f7c8 // indirect
 	github.com/filagora/filagora-zencart-site v0.0.0-20261205135840-750c9e348ced // indirect
 	github.com/imfing/hextra v0.13.0 // indirect
 )
