@@ -1,22 +1,103 @@
 baseURL: /
 title: Filagora Developer Docs
 defaultContentLanguage: en
-languages:
-  en:
-    contentDir: content/en
-    label: English
-    locale: en-US
-    weight: 1
+locale: en-US
 enableRobotsTXT: true
 enableGitInfo: true
 disableKinds: [taxonomy]
 
 module:
+  # Hugo's default is `direct` (git per module), which races when many modules download at once.
+  proxy: https://proxy.golang.org,direct
   hugoVersion:
     extended: true
     min: 0.160.1
   imports:
     - path: github.com/imfing/hextra
+    - path: github.com/filagora/filagora-core
+      mounts:
+        - source: docs
+          target: content/docs/packages/core
+    - path: github.com/filagora/filagora-entitlements
+      mounts:
+        - source: docs
+          target: content/docs/packages/entitlements
+    - path: github.com/filagora/filagora-forums
+      mounts:
+        - source: docs
+          target: content/docs/packages/forums
+    - path: github.com/filagora/filagora-cms
+      mounts:
+        - source: docs
+          target: content/docs/packages/cms
+    - path: github.com/filagora/filagora-search
+      mounts:
+        - source: docs
+          target: content/docs/packages/search
+    - path: github.com/filagora/filagora-messages
+      mounts:
+        - source: docs
+          target: content/docs/packages/messages
+    - path: github.com/filagora/filagora-notifications
+      mounts:
+        - source: docs
+          target: content/docs/packages/notifications
+    - path: github.com/filagora/filagora-push
+      mounts:
+        - source: docs
+          target: content/docs/packages/push
+    - path: github.com/filagora/filagora-memberships
+      mounts:
+        - source: docs
+          target: content/docs/packages/memberships
+    - path: github.com/filagora/filagora-compliance
+      mounts:
+        - source: docs
+          target: content/docs/packages/compliance
+    - path: github.com/filagora/filagora-logs
+      mounts:
+        - source: docs
+          target: content/docs/packages/logs
+    - path: github.com/filagora/filagora-plugins
+      mounts:
+        - source: docs
+          target: content/docs/packages/plugins
+    - path: github.com/filagora/filagora-plugins-security
+      mounts:
+        - source: docs
+          target: content/docs/packages/plugins-security
+    - path: github.com/filagora/filagora-forum-bugreports
+      mounts:
+        - source: docs
+          target: content/docs/packages/forum-bugreports
+    - path: github.com/filagora/filagora-ai
+      mounts:
+        - source: docs
+          target: content/docs/packages/ai
+    - path: github.com/filagora/filagora-ai-forums
+      mounts:
+        - source: docs
+          target: content/docs/packages/ai-forums
+    - path: github.com/filagora/filagora-zencart
+      mounts:
+        - source: docs
+          target: content/docs/packages/zencart
+    - path: github.com/filagora/filagora-demo
+      mounts:
+        - source: docs
+          target: content/docs/tooling/demo
+    - path: github.com/filagora/filagora-package-skeleton
+      mounts:
+        - source: docs
+          target: content/docs/tooling/package-skeleton
+    - path: github.com/filagora/filagora-shared
+      mounts:
+        - source: docs
+          target: content/docs/tooling/shared
+    - path: github.com/filagora/filagora-zencart-site
+      mounts:
+        - source: docs
+          target: content/docs/site
 
 markup:
   goldmark:
