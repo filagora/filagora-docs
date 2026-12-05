@@ -11,6 +11,7 @@ Developer documentation for the Filagora packages. It explains how the code is o
 - **[Getting started]({{< relref "getting-started" >}})**: install the packages and run the demo app.
 - **[Concepts]({{< relref "concepts" >}})**: architecture, conventions, access control and extension points that apply to every package.
 - **[Packages]({{< relref "packages" >}})**: per-package reference.
+- **[The support site]({{< relref "site" >}})**: guides for the live Zen Cart site, from its repository.
 - **[Tooling]({{< relref "tooling" >}})**: the demo app, package skeleton and shared CI workflows.
 - **[Contributing]({{< relref "contributing" >}})**: working on the packages and on this site.
 
