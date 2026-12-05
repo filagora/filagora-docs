@@ -102,6 +102,8 @@ github.com/filagora/filagora-zencart v0.14.12-0.20261203034759-3b78231279e7 h1:5
 github.com/filagora/filagora-zencart v0.14.12-0.20261203034759-3b78231279e7/go.mod h1:fCQpNm2qJkADLJAXBrYIiORfn/gVIC6f61l2nsgz2dM=
 github.com/filagora/filagora-zencart v0.14.12-0.20261205133855-5c3c0e358258 h1:FHhUrg356xepabM8yjIWoMAqu9lIYzONjDi7PbTle8w=
 github.com/filagora/filagora-zencart v0.14.12-0.20261205133855-5c3c0e358258/go.mod h1:fCQpNm2qJkADLJAXBrYIiORfn/gVIC6f61l2nsgz2dM=
+github.com/filagora/filagora-zencart v0.14.12-0.20261205161003-b34f6b62f7c8 h1:HEapgCqLxRS9KtifKdBHkRR/xtYrZu1XgfJN3uHljiQ=
+github.com/filagora/filagora-zencart v0.14.12-0.20261205161003-b34f6b62f7c8/go.mod h1:fCQpNm2qJkADLJAXBrYIiORfn/gVIC6f61l2nsgz2dM=
 github.com/filagora/filagora-zencart-site v0.0.0-20261205104305-a0b529611762 h1:+ZEbg1ijRjSRDG+dmMhGJ7d8gZ/NTpaO4ot3MRj8pG4=
 github.com/filagora/filagora-zencart-site v0.0.0-20261205104305-a0b529611762/go.mod h1:B6cL+WOX/oCSluWKFIMxNfuwxMppYzzX6tDvCnSRqCA=
 github.com/filagora/filagora-zencart-site v0.0.0-20261205130150-28d146531bc0 h1:uCcRLayHe4sX7reSBst/2qehVSdskkrikuYHyR+eZSA=
