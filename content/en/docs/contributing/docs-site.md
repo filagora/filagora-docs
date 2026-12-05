@@ -4,20 +4,19 @@ weight: 10
 description: How the site is built, how to preview it, and how versions are published.
 ---
 
-The site is [Hugo](https://gohugo.io) with the [Docsy](https://www.docsy.dev) theme, pulled in as a Hugo module.
+The site is [Hugo](https://gohugo.io) with the [Hextra](https://imfing.github.io/hextra/) theme, pulled in as a Hugo module.
 
 ## Preview with DDEV (no local Hugo needed)
 
-The repository ships a `.ddev/` project with Hugo extended, Go and Node pre-installed at the versions CI uses, so the only prerequisite is [DDEV](https://ddev.readthedocs.io).
+The repository ships a `.ddev/` project with Hugo extended and Go pre-installed at the versions CI uses, so the only prerequisite is [DDEV](https://ddev.readthedocs.io).
 
 ```bash
 ddev start
 ddev serve           # then open https://filagora-docs.ddev.site:1313/
 ```
 
-`ddev serve` installs the npm packages on first use, generates the package pages from the packages' latest released READMEs (fetched from GitHub; set `SYNC_SOURCE=local` to read sibling checkouts instead, which are not mounted in the container) and starts `hugo server` with live reload. Stop it with Ctrl+C and `ddev stop`.
+`ddev serve` generates the package pages from the packages' latest released READMEs (fetched from GitHub; set `SYNC_SOURCE=local` to read sibling checkouts instead, which are not mounted in the container) and starts `hugo server` with live reload. Stop it with Ctrl+C and `ddev stop`.
 
-Use either DDEV or your own Hugo for a given checkout, not both: `npm ci` installs a Dart Sass binary for the platform it runs on, so switching between a macOS host and the Linux container means re-running `rm -rf node_modules && npm ci`.
 
 ## Or install Hugo yourself
 
@@ -26,8 +25,7 @@ Use either DDEV or your own Hugo for a given checkout, not both: `npm ci` instal
 | Tool | Version | Why |
 | --- | --- | --- |
 | Hugo **extended** | 0.160.1 or newer (CI uses 0.169.0) | Builds the site. The extended edition is required to compile the theme's Sass |
-| Go | 1.24 or newer | Hugo uses it to download the Docsy theme as a module |
-| Node.js and npm | 20 | Installs Bootstrap, Font Awesome and Dart Sass (`npm ci`) |
+| Go | 1.24 or newer | Hugo uses it to download the Hextra theme as a module |
 | Git | any | Hugo reads page history for "last modified" dates |
 
 ### Install Hugo
@@ -49,15 +47,8 @@ Go: `go version`, and install from [go.dev/dl](https://go.dev/dl/) if it is miss
 ## Preview locally
 
 ```bash
-npm ci               # once, and after package.json changes
-npm run serve        # then open http://localhost:1313/filagora-docs/
+hugo server          # then open http://localhost:1313/
 ```
-
-### Why `npm run serve` and not `hugo server`?
-
-Docsy compiles its CSS with **Dart Sass**, and Hugo only finds it if a `sass` executable is on your `PATH`. `npm ci` installs one (the `sass-embedded` package), but inside `node_modules`, where Hugo does not look. `npm run serve` runs `scripts/hugo.sh`, which locates that binary, adds it to `PATH` and then runs `hugo server`. Nothing else is different, and the same wrapper builds the site in CI.
-
-If you already have Dart Sass installed system-wide (`brew install sass/sass/sass`, or a release from the [Dart Sass repository](https://github.com/sass/dart-sass/releases) on your `PATH`), plain `hugo server` works and you can ignore the wrapper. A failure such as `TOCSS-DART: failed to transform "/scss/main.scss"` means Hugo cannot find Dart Sass: use `npm run serve`.
 
 ## What is written by hand and what is generated
 
@@ -68,7 +59,9 @@ If you already have Dart Sass installed system-wide (`brew install sass/sass/sas
 
 ## Versions
 
-Docsy's version menu links to separately built copies of the site. CI does this:
+> **Being retired.** The site is moving to a single "latest" while the packages are alpha, and Hextra has no version menu: the `release-*` machinery below no longer shows in the navigation. See `docs-design.md` in the planning repository.
+
+The former version menu links to separately built copies of the site. CI does this:
 
 | Source | Published at | Banner |
 | --- | --- | --- |

@@ -25,15 +25,10 @@ jobs:
       - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff # v5
         with:
           go-version: '1.24'
-      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
-        with:
-          node-version-file: .nvmrc
-          cache: npm
       - uses: peaceiris/actions-hugo@d1c81a15d4e6dca7086a17b9c2565cb70fd576bf # v3
         with:
           hugo-version: '0.169.0'
           extended: true
-      - run: npm ci
       - name: Generate the package pages from the packages' READMEs
         run: SYNC_SOURCE=github bash scripts/sync-packages.sh
       - name: Build this ref

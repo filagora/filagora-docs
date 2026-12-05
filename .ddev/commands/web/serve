@@ -7,7 +7,6 @@
 
 set -euo pipefail
 cd "$DDEV_COMPOSER_ROOT"
-[ -d node_modules/sass-embedded ] || npm ci
 SYNC_SOURCE="${SYNC_SOURCE:-github}" bash scripts/sync-packages.sh
 exec bash scripts/hugo.sh server --bind 0.0.0.0 --port 1313 --appendPort=false \
   --baseURL "https://${DDEV_HOSTNAME}:1313/" --disableFastRender "$@"
