@@ -62,11 +62,17 @@ github.com/filagora/filagora-search v0.2.8-0.20261203030729-ca0a3315b08c h1:qdVD
 github.com/filagora/filagora-search v0.2.8-0.20261203030729-ca0a3315b08c/go.mod h1:EPoITVlHKUGdMbTlT96WgT7BdvtV6CpxMlDtZStJh04=
 github.com/filagora/filagora-shared v0.0.0-20261203025721-fc46ed6bef35 h1:i8JeT6GO7vvJH0zo3eCcpiAVHYKGShIIOER7gePIqHc=
 github.com/filagora/filagora-shared v0.0.0-20261203025721-fc46ed6bef35/go.mod h1:x1vqKQlt0ewyMxOH2UiR0dAZYuFgmDpYi05wubOdbSw=
+github.com/filagora/filagora-shared v0.0.0-20261205130144-77f64ecef541 h1:3rLk2vfjTy8kwVApFRsZcPDWstBhYE7elmOgxeH7IL4=
+github.com/filagora/filagora-shared v0.0.0-20261205130144-77f64ecef541/go.mod h1:x1vqKQlt0ewyMxOH2UiR0dAZYuFgmDpYi05wubOdbSw=
 github.com/filagora/filagora-zencart v0.14.11 h1:Pfwe4WpZAzwpVe3LKzdCfYvhcAh8WCTIf6JgoGU9v/Q=
 github.com/filagora/filagora-zencart v0.14.11/go.mod h1:fCQpNm2qJkADLJAXBrYIiORfn/gVIC6f61l2nsgz2dM=
 github.com/filagora/filagora-zencart v0.14.12-0.20261203034759-3b78231279e7 h1:5saq0Gq5pG+1m5hezmgtSDjphsPcwLUDfvjYUxuR5nE=
 github.com/filagora/filagora-zencart v0.14.12-0.20261203034759-3b78231279e7/go.mod h1:fCQpNm2qJkADLJAXBrYIiORfn/gVIC6f61l2nsgz2dM=
+github.com/filagora/filagora-zencart v0.14.12-0.20261205133855-5c3c0e358258 h1:FHhUrg356xepabM8yjIWoMAqu9lIYzONjDi7PbTle8w=
+github.com/filagora/filagora-zencart v0.14.12-0.20261205133855-5c3c0e358258/go.mod h1:fCQpNm2qJkADLJAXBrYIiORfn/gVIC6f61l2nsgz2dM=
 github.com/filagora/filagora-zencart-site v0.0.0-20261205104305-a0b529611762 h1:+ZEbg1ijRjSRDG+dmMhGJ7d8gZ/NTpaO4ot3MRj8pG4=
 github.com/filagora/filagora-zencart-site v0.0.0-20261205104305-a0b529611762/go.mod h1:B6cL+WOX/oCSluWKFIMxNfuwxMppYzzX6tDvCnSRqCA=
+github.com/filagora/filagora-zencart-site v0.0.0-20261205130150-28d146531bc0 h1:uCcRLayHe4sX7reSBst/2qehVSdskkrikuYHyR+eZSA=
+github.com/filagora/filagora-zencart-site v0.0.0-20261205130150-28d146531bc0/go.mod h1:B6cL+WOX/oCSluWKFIMxNfuwxMppYzzX6tDvCnSRqCA=
 github.com/imfing/hextra v0.13.0 h1:1zhCYy0tA9ZRErFBlU6NJEgR1HjK69bgd52EmpwnG00=
 github.com/imfing/hextra v0.13.0/go.mod h1:vi+yhpq8YPp/aghvJlNKVnJKcPJ/VyAEcfC1BSV9ARo=

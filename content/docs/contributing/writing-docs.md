@@ -72,4 +72,4 @@ DOCS_LOCAL=1 python3 scripts/lint-docs.py     # the sibling checkouts instead of
 python3 scripts/lint-docs.py docs/            # only the files you are writing
 ```
 
-CI runs the first form on every pull request here. A package's own pull request does not run it yet: a broken page shows up when the bump pull request that picks up the package change fails.
+CI runs the first form on every pull request here and fails the build on any problem. A package's own pull request does not run it yet: a broken page shows up when the pull request that moves the pinned module versions fails, so fix the page in the package and then move the pin.
