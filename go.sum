@@ -8,6 +8,8 @@ github.com/filagora/filagora-ai-forums v0.1.4-0.20261203030538-996ba05c31a3 h1:K
 github.com/filagora/filagora-ai-forums v0.1.4-0.20261203030538-996ba05c31a3/go.mod h1:9e0o0fOiYsCtdhuZ5Tli3KARg0/y3Uy5N/iBvl0VDGI=
 github.com/filagora/filagora-cms v0.4.11 h1:XB0j7ZrtTq9eIi4xn8TExvZYIHvSY+4q7I9n2SXYdBo=
 github.com/filagora/filagora-cms v0.4.11/go.mod h1:dvHqD5VSMAOWQ4JQ4VyvmqMq82GjjcBPOMB4ilZntXE=
+github.com/filagora/filagora-cms v0.4.12-0.20261205145001-596318c7a44b h1:0Ed6ZghwPiL/4v76ab6sFWVIxwyGFea6DUJbG4sXfdM=
+github.com/filagora/filagora-cms v0.4.12-0.20261205145001-596318c7a44b/go.mod h1:dvHqD5VSMAOWQ4JQ4VyvmqMq82GjjcBPOMB4ilZntXE=
 github.com/filagora/filagora-compliance v0.1.3 h1:vJYKY9bcZjmxZPFdjyzy+VWmB5VvT+ZBmpjNIc+EKWs=
 github.com/filagora/filagora-compliance v0.1.3/go.mod h1:qCqLKykMzt3d6Ksd8fPRIvsF/Nr2Lpq6B7ZTrtlKUGw=
 github.com/filagora/filagora-compliance v0.1.4-0.20261203030551-28c24e2aea5a h1:WEpb5fO5Vpj+Puvm+MxFY5wJHuwJmQKTiCIx7dqbvys=
@@ -24,12 +26,16 @@ github.com/filagora/filagora-entitlements v0.2.6 h1:Lf4EIQmWZ35sXPc9GEDri68TP9Rn
 github.com/filagora/filagora-entitlements v0.2.6/go.mod h1:NI5LeUikyBB6poND8ZXuJr7+YGhVW2SZ66evcbWXU4M=
 github.com/filagora/filagora-entitlements v0.2.7-0.20261203030618-cb3f6eb20cb4 h1:i4LlkZuKaUc7kxLf3OTAFPyh3fGPvGEdSW/sToYvc/I=
 github.com/filagora/filagora-entitlements v0.2.7-0.20261203030618-cb3f6eb20cb4/go.mod h1:NI5LeUikyBB6poND8ZXuJr7+YGhVW2SZ66evcbWXU4M=
+github.com/filagora/filagora-entitlements v0.2.7-0.20261205144314-34f3cfa8b453 h1:vi+qa7ZRCAFOHk8XEkqtWKNUIqrtgaEdqJHlXlzpRWc=
+github.com/filagora/filagora-entitlements v0.2.7-0.20261205144314-34f3cfa8b453/go.mod h1:NI5LeUikyBB6poND8ZXuJr7+YGhVW2SZ66evcbWXU4M=
 github.com/filagora/filagora-forum-bugreports v0.1.4 h1:kAZoDoQ7utraPskhOG9Yg5+uVyKLyTqa+M6rgyFNXUc=
 github.com/filagora/filagora-forum-bugreports v0.1.4/go.mod h1:eLH0By/1Igj4+2EsOm3V8tNMLJ++lp4GQ8GPQOHV7W4=
 github.com/filagora/filagora-forum-bugreports v0.1.5-0.20261203030625-bd98585bb5ed h1:OeyGRb814PTD801C93SgYWkYx7Kws7uBcNUbe8W+1gw=
 github.com/filagora/filagora-forum-bugreports v0.1.5-0.20261203030625-bd98585bb5ed/go.mod h1:eLH0By/1Igj4+2EsOm3V8tNMLJ++lp4GQ8GPQOHV7W4=
 github.com/filagora/filagora-forums v0.6.14 h1:IJ8a5C4qgTABId7EMWQXlS7XIeDk6U1fhx+L4eLq5J4=
 github.com/filagora/filagora-forums v0.6.14/go.mod h1:l9gxZx8PX5r3tVzgu6otlM5NsgkimJg2F+TGM8czjug=
+github.com/filagora/filagora-forums v0.6.15-0.20261205144759-bac5c9c4efaa h1:uf7LqzHK2FD975nwM1SMFe9Jk8Y6to0xh8enVDJ7/C4=
+github.com/filagora/filagora-forums v0.6.15-0.20261205144759-bac5c9c4efaa/go.mod h1:l9gxZx8PX5r3tVzgu6otlM5NsgkimJg2F+TGM8czjug=
 github.com/filagora/filagora-logs v0.3.4 h1:N1CMrJpwO+KWywSH8jv/CHrONNbmiDjlNDka79Ccejw=
 github.com/filagora/filagora-logs v0.3.4/go.mod h1:Yr97ebUf74YfFFSE3mcy8NeOXosoFFiYTskrX+c7l7g=
 github.com/filagora/filagora-logs v0.3.5-0.20261203030637-1fc0acf7fbcc h1:h4ARdR4Tjov88SUYZ/DuYE7MivzzNwHGnIiW/9I2IC8=
@@ -50,6 +56,8 @@ github.com/filagora/filagora-plugins v0.6.3 h1:agvB4rsNMdWLb753eOf0Z5nTPGDogHHNn
 github.com/filagora/filagora-plugins v0.6.3/go.mod h1:o2KwvXOycFDbQQwhD3c3E3eQEcE9LCyWXmJmHCFz9VA=
 github.com/filagora/filagora-plugins v0.6.4-0.20261203030710-64b7ff5268cc h1:70aiLduK1TiNXLowZXVDZdVKJlU5LxGu/3Jzph/nCUU=
 github.com/filagora/filagora-plugins v0.6.4-0.20261203030710-64b7ff5268cc/go.mod h1:o2KwvXOycFDbQQwhD3c3E3eQEcE9LCyWXmJmHCFz9VA=
+github.com/filagora/filagora-plugins v0.6.4-0.20261205145212-a0b3c44b7dc8 h1:SUIgofjUgOZsRdAgOjtgHvOkFL8yfA+R22hsF/Nd8ag=
+github.com/filagora/filagora-plugins v0.6.4-0.20261205145212-a0b3c44b7dc8/go.mod h1:o2KwvXOycFDbQQwhD3c3E3eQEcE9LCyWXmJmHCFz9VA=
 github.com/filagora/filagora-plugins-security v0.1.11 h1:Nksn1GVj3C2rP/Xhv7D3uv98/dVB0PwaStbV2U7EydQ=
 github.com/filagora/filagora-plugins-security v0.1.11/go.mod h1:L4xTxtG0QLetuvbFY61e1pj5wZZNYbaB5S/ujAIex7w=
 github.com/filagora/filagora-plugins-security v0.1.12-0.20261203030717-fce1d4c25ce0 h1:bE0T8sbmp+6bbRP4peaZRn+JfF+zgu+EobF4r9oOCM8=
