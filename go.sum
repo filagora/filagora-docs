@@ -74,5 +74,7 @@ github.com/filagora/filagora-zencart-site v0.0.0-20261205104305-a0b529611762 h1:
 github.com/filagora/filagora-zencart-site v0.0.0-20261205104305-a0b529611762/go.mod h1:B6cL+WOX/oCSluWKFIMxNfuwxMppYzzX6tDvCnSRqCA=
 github.com/filagora/filagora-zencart-site v0.0.0-20261205130150-28d146531bc0 h1:uCcRLayHe4sX7reSBst/2qehVSdskkrikuYHyR+eZSA=
 github.com/filagora/filagora-zencart-site v0.0.0-20261205130150-28d146531bc0/go.mod h1:B6cL+WOX/oCSluWKFIMxNfuwxMppYzzX6tDvCnSRqCA=
+github.com/filagora/filagora-zencart-site v0.0.0-20261205135840-750c9e348ced h1:f6QnjLi6b21gSjy5IYw5K3vgRaoJY9GQxLTw1XuNYVM=
+github.com/filagora/filagora-zencart-site v0.0.0-20261205135840-750c9e348ced/go.mod h1:B6cL+WOX/oCSluWKFIMxNfuwxMppYzzX6tDvCnSRqCA=
 github.com/imfing/hextra v0.13.0 h1:1zhCYy0tA9ZRErFBlU6NJEgR1HjK69bgd52EmpwnG00=
 github.com/imfing/hextra v0.13.0/go.mod h1:vi+yhpq8YPp/aghvJlNKVnJKcPJ/VyAEcfC1BSV9ARo=
