@@ -1,5 +1,6 @@
 ---
 title: Extension points
+doc_type: concept
 weight: 40
 description: The registries, contracts and events you extend instead of editing package code.
 ---

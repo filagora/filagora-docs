@@ -1,5 +1,6 @@
 ---
 title: Access control
+doc_type: concept
 weight: 30
 description: How packages ask whether a user may do something, and how to plug in your own answer.
 ---

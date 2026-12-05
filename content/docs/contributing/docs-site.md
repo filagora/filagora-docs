@@ -1,5 +1,6 @@
 ---
 title: This documentation site
+doc_type: reference
 weight: 10
 description: How the site is built, how to preview it, and how versions are published.
 ---
