@@ -16,6 +16,8 @@ github.com/filagora/filagora-core v0.2.8 h1:XPIH+xndNYSQnxLQ8RFTCPqP84/dV9+JemmJ
 github.com/filagora/filagora-core v0.2.8/go.mod h1:IwTjp5TtScbTSMUYaH1MyleKThpW/LanUuZ+cjXVIJc=
 github.com/filagora/filagora-core v0.2.9-0.20261203030557-b65bd504bf6e h1:42bwm7ltE5GrRE4tyelVe5l7yBYL710nCCffEb/4Suw=
 github.com/filagora/filagora-core v0.2.9-0.20261203030557-b65bd504bf6e/go.mod h1:IwTjp5TtScbTSMUYaH1MyleKThpW/LanUuZ+cjXVIJc=
+github.com/filagora/filagora-core v0.2.9-0.20261205142340-66c4ce0fe70c h1:Pv82ezuIM5qvbm4vOW4uCZ7yW8z5t1jR22rxZ4FY0fI=
+github.com/filagora/filagora-core v0.2.9-0.20261205142340-66c4ce0fe70c/go.mod h1:IwTjp5TtScbTSMUYaH1MyleKThpW/LanUuZ+cjXVIJc=
 github.com/filagora/filagora-demo v0.0.0-20261203030604-c93e85eb3be2 h1:ENrsEuWYM8UtxWLfz8Q0ErAjuzKJ0Uor9V9xSrQlPlE=
 github.com/filagora/filagora-demo v0.0.0-20261203030604-c93e85eb3be2/go.mod h1:G9sfcZ0zFtFRSfxXe8nJ672RcjPnkdj9X6ZeY17GPTw=
 github.com/filagora/filagora-entitlements v0.2.6 h1:Lf4EIQmWZ35sXPc9GEDri68TP9RnDRND41/ZzJmRQ7w=
