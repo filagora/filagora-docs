@@ -112,9 +112,9 @@ while IFS='|' read -r repo section weight title; do
       [ -n "$version" ] && echo "  package_version: $version"
       echo "---"
       echo
-      echo "{{% pageinfo %}}"
+      echo "{{< callout type=\"info\" >}}"
       echo "This page is generated from the package's [CHANGELOG]($org/$repo/blob/HEAD/CHANGELOG.md)${version:+ at \`$version\`}. To change it, edit the changelog in [\`$repo\`]($org/$repo). See also the [$title package page]({{< relref \"/docs/$section/$slug\" >}})."
-      echo "{{% /pageinfo %}}"
+      echo "{{< /callout >}}"
       echo
       awk 'BEGIN{h=0} !h && /^# /{h=1; next} {print}' "$changelog"
     } > "$root/content/en/docs/changelog/$slug.md"
@@ -134,9 +134,9 @@ while IFS='|' read -r repo section weight title; do
     [ -n "$version" ] && echo "  package_version: $version"
     echo "---"
     echo
-    echo "{{% pageinfo %}}"
+    echo "{{< callout type=\"info\" >}}"
     echo "This page is generated from the package's [README]($org/$repo#readme)${version:+ at \`$version\`}. To change it, edit the README in [\`$repo\`]($org/$repo) and the next build picks it up."
-    echo "{{% /pageinfo %}}"
+    echo "{{< /callout >}}"
     echo
     # Drop the README's H1 (the page title replaces it) and point relative
     # links at the repository, since they do not resolve on this site.

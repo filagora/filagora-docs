@@ -1,4 +1,2 @@
-github.com/docsy/docsy/theme v0.18.1 h1:EziwqSluJlVYtV84+l9hrdpIwkNopBxjJ8dhpidjcfo=
-github.com/docsy/docsy/theme v0.18.1/go.mod h1:9SfRupN4s/a/PKbXmDHXYo9L+CQI+sokXbXuOxUR91E=
-github.com/google/docsy v0.18.1 h1:32N3PQm7ReHJLMb0jcfFxP1Kux52yS5CkvEDLOLvMag=
-github.com/google/docsy v0.18.1/go.mod h1:alhAPKceHP14eqO+nJEhYehHeNcPKV8QnduoauTBZhs=
+github.com/imfing/hextra v0.13.0 h1:1zhCYy0tA9ZRErFBlU6NJEgR1HjK69bgd52EmpwnG00=
+github.com/imfing/hextra v0.13.0/go.mod h1:vi+yhpq8YPp/aghvJlNKVnJKcPJ/VyAEcfC1BSV9ARo=

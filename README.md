@@ -1,7 +1,7 @@
 # Filagora docs
 
 Developer documentation for the [Filagora](https://github.com/filagora) packages, built with
-[Hugo](https://gohugo.io) and the [Docsy](https://www.docsy.dev) theme.
+[Hugo](https://gohugo.io) and the [Hextra](https://imfing.github.io/hextra/) theme.
 
 With [DDEV](https://ddev.readthedocs.io), nothing else is needed:
 
@@ -10,13 +10,11 @@ ddev start
 ddev serve           # https://filagora-docs.ddev.site:1313/
 ```
 
-Or install the tools yourself. Needs Hugo **extended** 0.160.1+, Go 1.24+ and Node 20; see
-[This documentation site](content/en/docs/contributing/docs-site.md) for installing them and
-why `npm run serve` is used instead of `hugo server`.
+Or install the tools yourself. Needs Hugo **extended** 0.160.1+ and Go 1.24+ (no Node or Sass: Hextra ships its compiled CSS); see
+[This documentation site](content/en/docs/contributing/docs-site.md).
 
 ```bash
-npm ci
-npm run serve         # runs `hugo server` with Dart Sass on the PATH
+hugo server
 ```
 
 Concept and contributing pages are hand-written under `content/en/docs/`. The package and
