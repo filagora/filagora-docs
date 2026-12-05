@@ -1,6 +1,8 @@
 #!/usr/bin/env bash
-# Generates the per-package pages from each package's README.md so the docs
-# cannot drift from the packages. The generated pages are not committed on
+# Generates each package's landing page (`<section>/<slug>/_index.md`) from its
+# README.md so the docs cannot drift from the packages. The rest of a package's
+# `docs/` folder is mounted beside it by Hugo Modules (see `module.imports` in
+# hugo.yaml), so a package's README is its landing page and `docs/` its sub-pages. The generated pages are not committed on
 # `master`: CI runs this before every build.
 #
 #   SYNC_SOURCE=github  (CI, `ddev serve`) the README at each package's latest
@@ -13,7 +15,7 @@
 #   SYNC_SOURCE=github bash scripts/sync-packages.sh
 #
 # A release branch freezes its docs: it commits the generated pages and adds
-# content/en/docs/.frozen, which makes this script a no-op there.
+# content/docs/.frozen, which makes this script a no-op there.
 #
 # Only public packages are listed. Never add a private repository here.
 set -euo pipefail
@@ -23,8 +25,8 @@ packages_dir="${PACKAGES_DIR:-$(cd "$root/.." && pwd)}"
 source_mode="${SYNC_SOURCE:-local}"
 org="https://github.com/filagora"
 
-if [ -e "$root/content/en/docs/.frozen" ]; then
-  echo "content/en/docs/.frozen exists: keeping the committed package pages"
+if [ -e "$root/content/docs/.frozen" ]; then
+  echo "content/docs/.frozen exists: keeping the committed package pages"
   exit 0
 fi
 
@@ -53,7 +55,8 @@ filagora-shared|tooling|30|Shared workflows
 '
 
 for section in packages tooling changelog; do
-  find "$root/content/en/docs/$section" -name '*.md' ! -name '_index.md' -delete
+  find "$root/content/docs/$section" -mindepth 1 ! -name '_index.md' ! -path "$root/content/docs/$section/_index.md" -delete 2>/dev/null || true
+  rm -rf "$root/content/docs/$section"/*/
 done
 
 while IFS='|' read -r repo section weight title; do
@@ -84,7 +87,8 @@ while IFS='|' read -r repo section weight title; do
     version="$(git -C "$packages_dir/$repo" describe --tags --abbrev=0 2>/dev/null || true)"
   fi
   slug="${repo#filagora-}"
-  out="$root/content/en/docs/$section/$slug.md"
+  mkdir -p "$root/content/docs/$section/$slug"
+  out="$root/content/docs/$section/$slug/_index.md"
 
   # The package's CHANGELOG.md, at the same ref as the README, becomes a page
   # under Changelog. Packages without one (the demo app) get none.
@@ -117,8 +121,8 @@ while IFS='|' read -r repo section weight title; do
       echo "{{< /callout >}}"
       echo
       awk 'BEGIN{h=0} !h && /^# /{h=1; next} {print}' "$changelog"
-    } > "$root/content/en/docs/changelog/$slug.md"
-    echo "wrote content/en/docs/changelog/$slug.md"
+    } > "$root/content/docs/changelog/$slug.md"
+    echo "wrote content/docs/changelog/$slug.md"
   fi
   rm -f "$changelog"
 

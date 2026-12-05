@@ -50,12 +50,26 @@ Go: `go version`, and install from [go.dev/dl](https://go.dev/dl/) if it is miss
 hugo server          # then open http://localhost:1313/
 ```
 
-## What is written by hand and what is generated
+## Where the pages come from
 
-- `content/en/docs/concepts/`, `getting-started/` and `contributing/` are hand-written. Edit them directly.
-- `content/en/docs/packages/`, `tooling/` and `changelog/` are **generated from each package's README (and `CHANGELOG.md`)** and are not committed on `master`. CI runs `scripts/sync-packages.sh` before every build, fetching the README at each package's latest release tag, so a package's docs update when it is released. A daily scheduled build also picks up changes. Do not edit these pages: change the README in the package.
+- `content/docs/concepts/`, `getting-started/` and `contributing/`, and `content/guide/`, are hand-written here. Edit them directly.
+- **A package's `docs/` folder is mounted into this site** by Hugo Modules (see `module.imports` in `hugo.yaml`), at `/docs/packages/<name>/` (packages), `/docs/tooling/<name>/` (the demo, skeleton and shared workflows) or `/docs/site/` (the support site's `docs/`). Each build uses the package's default branch, pinned by `go.sum`; the pin moves when someone runs `hugo mod get -u` (a scheduled pull request will do this). To add a package, add an `imports` entry with the same mount, then `hugo mod get github.com/filagora/<repo>@master`. Public repositories only.
+- Until a package's README detail has moved into its `docs/`, its landing page (`/docs/packages/<name>/`) is **generated from its README** by `scripts/sync-packages.sh`, along with the changelog pages. These are not committed on `master`; CI runs the script before every build. Do not edit them: change the README or `CHANGELOG.md` in the package.
 
-  To preview locally, run `bash scripts/sync-packages.sh` (reads the sibling checkouts) or `SYNC_SOURCE=github bash scripts/sync-packages.sh`. Add a package by adding a line to the manifest in the script (public repositories only).
+### Writing a page in a package's `docs/`
+
+- Plain Markdown, one topic per file, with front matter that holds only `title` and `weight` (lower weight sorts first).
+- Do not add `_index.md`: the package's README is its landing page.
+- Link to other pages on this site with site-absolute paths (`/docs/packages/cms/...`), not `../`. Link to code on GitHub with full URLs.
+- Never put a host name, address, token, real person's data or a screenshot of real data in a page: this site is public and CI runs a leak scan.
+
+### Previewing unpushed package docs
+
+```bash
+DOCS_LOCAL=1 bash scripts/hugo.sh server     # modules read the sibling checkouts
+```
+
+`DOCS_LOCAL=1` points each module at `../filagora-<name>` for this run only (set `PACKAGES_DIR` if your checkouts live elsewhere). Without it the build reads each package's default branch, as CI does.
 
 ## Versions
 
@@ -70,4 +84,4 @@ The former version menu links to separately built copies of the site. CI does th
 
 To cut a docs version when a Filagora release set ships: create `release-0.3` from `master`, add an entry to `params.versions` in `hugo.yaml` on `master`, and push. Later changes to a release's docs go on its branch.
 
-A release branch is a frozen snapshot, so on that branch run the sync once, commit the generated pages, and add an empty `content/en/docs/.frozen` file (and remove the generated-pages entries from `.gitignore`). The sync is then a no-op there and the old version does not change when a README does. The build passes `HUGO_PARAMS_VERSION` and `HUGO_PARAMS_ARCHIVED_VERSION` for each branch, so no per-branch config edits are needed.
+A release branch is a frozen snapshot, so on that branch run the sync once, commit the generated pages, and add an empty `content/docs/.frozen` file (and remove the generated-pages entries from `.gitignore`). The sync is then a no-op there and the old version does not change when a README does. The build passes `HUGO_PARAMS_VERSION` and `HUGO_PARAMS_ARCHIVED_VERSION` for each branch, so no per-branch config edits are needed.
