@@ -1,5 +1,6 @@
 ---
 title: Local development
+doc_type: reference
 weight: 5
 description: Check out a package, run its tests, and develop it inside the demo app.
 ---
@@ -57,7 +58,7 @@ For packages that add Filament screens or commands, also run `php artisan filago
 
 1. Clone the demo and the packages you will touch **side by side**:
 
-   ```
+   ```text
    filagora/
      filagora-core/
      filagora-forums/

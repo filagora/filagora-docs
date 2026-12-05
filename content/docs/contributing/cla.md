@@ -1,5 +1,6 @@
 ---
 title: Contributor License Agreement
+doc_type: reference
 weight: 20
 description: The terms every Filagora contribution is submitted under.
 ---
