@@ -7,6 +7,8 @@ enableGitInfo: true
 disableKinds: [taxonomy]
 
 module:
+  # Hugo's default is `direct` (git per module), which races when many modules download at once.
+  proxy: https://proxy.golang.org,direct
   hugoVersion:
     extended: true
     min: 0.160.1
