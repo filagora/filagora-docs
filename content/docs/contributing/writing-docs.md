@@ -73,3 +73,14 @@ python3 scripts/lint-docs.py docs/            # only the files you are writing
 ```
 
 CI runs the first form on every pull request here and fails the build on any problem. A package's own pull request does not run it yet: a broken page shows up when the pull request that moves the pinned module versions fails, so fix the page in the package and then move the pin.
+
+### The link check
+
+After a build, `scripts/check-links.py` follows every internal link and `#heading` anchor in the built site, so a renamed page or heading that something still points at fails the build:
+
+```bash
+hugo --minify -d public
+python3 scripts/check-links.py public /
+```
+
+The second argument is the site's base path (`/` locally and in CI). External links are not followed.

@@ -31,6 +31,10 @@ def mounted_dirs():
             i += 1
         if i >= len(out):
             break
+        if out[i] != "{":
+            # Module download progress ("go: downloading ...") can precede the JSON.
+            i = out.find("\n", i) + 1 or len(out)
+            continue
         mod, i = dec.raw_decode(out, i)
         path = mod.get("path", "")
         if path.startswith("github.com/filagora/") and not path.endswith("/filagora-docs"):

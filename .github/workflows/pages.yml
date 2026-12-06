@@ -47,6 +47,8 @@ jobs:
         run: bash scripts/hugo.sh --gc --minify --environment production
         env:
           HUGO_PARAMS_VERSION: ${{ github.ref_name == 'master' && 'dev' || github.ref_name }}
+      - name: Check the internal links and anchors
+        run: python3 scripts/check-links.py public /
       - name: Assemble every version
         if: github.event_name != 'pull_request' && (github.ref_name == 'master' || startsWith(github.ref_name, 'release-'))
         run: bash scripts/build-all-versions.sh site
