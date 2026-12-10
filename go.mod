@@ -18,7 +18,7 @@ require (
 	github.com/filagora/filagora-notifications v0.2.1-0.20261205151026-3dd0429bd6cc // indirect
 	github.com/filagora/filagora-package-skeleton v0.0.0-20261203030351-8b946e4385ec // indirect
 	github.com/filagora/filagora-plugins v0.6.4-0.20261205145212-a0b3c44b7dc8 // indirect
-	github.com/filagora/filagora-plugins-security v0.1.12-0.20261205155520-2769698545d6 // indirect
+	github.com/filagora/filagora-plugins-security v0.1.13 // indirect
 	github.com/filagora/filagora-push v0.1.4-0.20261205152440-e15d280cce5f // indirect
 	github.com/filagora/filagora-search v0.2.8-0.20261205151320-1e0276bdcd95 // indirect
 	github.com/filagora/filagora-shared v0.0.0-20261205130144-77f64ecef541 // indirect
